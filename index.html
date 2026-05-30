@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Capacitación TIC'S</title>
+
+<!-- 🔵 ICONO DE PESTAÑA (FAVICON) -->
+<link rel="icon" type="logocapa.jpeg" href="logocapa.jpeg">
+
+<style>
+
+/* ===== HEADER ===== */
+header{
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px 20px 10px 20px;
+    text-align: center;
+    position: relative;
+}
+
+/* LOGO */
+.logo{
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    width: 80px;
+}
+
+/* ===== MENÚ ===== */
+.menu{
+    position: relative;
+    z-index: 50;
+}
+
+.menu ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    justify-content: center;
+
+    background-color: #34495e;
+    margin-top: 10px;
+
+    gap: 25px;
+}
+
+/* SEMESTRES */
+.menu ul li{
+    position: relative;
+}
+
+/* LINKS PRINCIPALES */
+.menu ul li > a{
+    display: block;
+    padding: 15px 30px;
+    color: white;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.menu ul li > a:hover{
+    background-color: #1abc9c;
+}
+
+/* ===== SUBMENÚ ===== */
+.submenu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    background-color: #2c3e50;
+    min-width: 220px;
+
+    z-index: 100;
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* ITEMS DEL SUBMENÚ */
+.submenu li{
+    display: block;
+    width: 100%;
+    padding: 10px;
+    color: white;
+}
+
+.submenu li:hover{
+    background-color: #1abc9c;
+}
+
+/* mostrar submenú */
+.menu ul li:hover .submenu{
+    display: flex;
+}
+
+/* ===== CUERPO ===== */
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.contenido{
+    padding: 20px;
+    margin-top: 80px;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+footer a{
+    color: #00d4ff;
+    text-decoration: none;
+}
+
+footer a:hover{
+    text-decoration: underline;
+}
+
+</style>
+</head>
+
+<body style="background-image: url('fondo.jpg'); background-size: cover;">
+
+<header>
+
+    <img src="logocapa.jpeg" class="logo">
+
+    <h1>Capacitación TIC'S</h1>
+    <p>Formación en Tecnologías de la Información y la Comunicación</p>
+
+</header>
+
+<!-- MENÚ -->
+<nav class="menu">
+<ul>
+
+    <li>
+        <a href="tercero.html">3° Semestre</a>
+        <ul class="submenu">
+            <li>Gestión de archivos</li>
+            <li>Hojas de cálculo</li>
+        </ul>
+    </li>
+
+    <li>
+        <a href="cuartos.html">4° Semestre</a>
+        <ul class="submenu">
+            <li>Comunidades virtuales</li>
+            <li>Redes de cómputo</li>
+        </ul>
+    </li>
+
+    <li>
+        <a href="quintos.html">5° Semestre</a>
+        <ul class="submenu">
+            <li>Sistemas de información</li>
+            <li>Programación</li>
+        </ul>
+    </li>
+
+    <li>
+        <a href="sextos.html">6° Semestre</a>
+        <ul class="submenu">
+            <li>Diseño web</li>
+            <li>Diseño digital</li>
+        </ul>
+    </li>
+
+</ul>
+</nav>
+
+<div class="contenido">
+
+<hr><hr>
+
+<h3>Objetivos de la capacitación</h3>
+<dl>
+ <dt><b>Desarrollo de competencias digitales</b></dt>
+ <dd>Capacitar a los estudiantes para el uso de herramientas tecnológicas necesarias en el entorno profesional.</dd>
+
+ <dt><b>Seguridad y gestión</b></dt>
+ <dd>Aprender a gestionar la información de manera segura y eficiente.</dd>
+
+ <dt><b>Comunicación e interconectividad</b></dt>
+ <dd>Fomentar el uso consciente y responsable de las nuevas formas de trabajo y la comunicación.</dd>
+</dl>
+
+<hr><hr>
+
+<h3>Áreas académicas relacionadas con las TIC'S:</h3>
+<ol>
+ <li>Ingenierías y Ciencias de la Computación</li>
+ <li>Educación y Aprendizaje</li>
+ <li>Empresa, Economía y Marketing</li>
+</ol>
+
+<hr><hr>
+
+</div>
+
+<footer>
+    <p><b>Capacitación TIC'S</b></p>
+    <p>© 2026 Todos los derechos reservados</p>
+    <p>Contacto: <a href="mailto:alu_232003197@cobachmorelos.edu.mx">alu_232003197@cobachmorelos.edu.mx</a></p>
+</footer>
+
+</body>
+</html>
